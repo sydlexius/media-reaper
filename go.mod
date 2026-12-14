@@ -10,7 +10,7 @@ require (
 	github.com/swaggo/echo-swagger v1.5.2
 	github.com/swaggo/swag v1.16.6
 	golang.org/x/crypto v0.61.0
-	golift.io/starr v1.4.1
+	golift.io/starr v1.5.0
 	modernc.org/sqlite v1.64.0
 )
 
